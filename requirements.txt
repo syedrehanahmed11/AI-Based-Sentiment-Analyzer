@@ -1,0 +1,5 @@
+flask>=3.0
+pymongo>=4.6
+transformers>=4.40
+torch>=2.2
+python-dotenv>=1.0
